@@ -22,4 +22,5 @@ console.log('boost-x-daily-20261225-2000 entry');
 posts.forEach((url, i) => {
   console.log(`${i + 1}. ${idOf(url)} ${url}`);
 });
-console.log(`posts=${posts.length}`);
+const unique = new Set(posts).size;
+console.log(`posts=${posts.length} unique=${unique} valid=${unique === posts.length && posts.length <= 4}`);
